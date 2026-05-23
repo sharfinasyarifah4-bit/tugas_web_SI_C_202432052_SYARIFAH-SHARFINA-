@@ -1,0 +1,94 @@
+/* Syarifahsharfina_202432052*/
+
+body{
+    background-color: #f0f2f5;
+    font-family: Verdana, sans-serif;
+    margin: 0;
+}
+
+/* Header */
+header{
+    background-color: #5579b7;
+    color: white;
+    text-align: center;
+    padding: 25px 0;
+}
+
+header h1{
+    font-size: 50px;
+    margin-bottom: 15px;
+}
+
+nav a{
+    color: #dfe7f7;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 20px;
+}
+
+nav a.active{
+    color: white;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+/* Main */
+main{
+    display: flex;
+    justify-content: center;
+    margin-top: 40px;
+}
+
+/* Form */
+.reg-form{
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 600px;
+    border-top: 5px solid #476EAE;
+}
+
+fieldset{
+    border: none;
+}
+
+legend{
+    font-size: 1.8em;
+    color: #476EAE;
+    margin-bottom: 20px;
+}
+
+.form-group{
+    margin-bottom: 20px;
+}
+
+label{
+    font-weight: bold;
+}
+
+input[type="text"],
+select,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+button{
+    background: #476EAE;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    font-size: 16px;
+}
+
+button:hover{
+    background-color: #365a92;
+}

@@ -1,0 +1,38 @@
+/* Syarifahsharfina_202432052*/
+
+body{
+    background: linear-gradient(135deg, #111111 0%, #2c3e50 100%);
+}
+
+/* Card Login */
+.card{
+    border-radius: 15px;
+}
+
+.login-card{
+    width: 25rem;
+    background-color: #6c757d !important;
+}
+
+/* Navbar */
+.nav-link{
+    color: rgba(255,255,255,0.8) !important;
+    margin-left: 10px;
+}
+
+.nav-link:hover{
+    color: #f1c40f !important;
+}
+
+/* Form */
+.form-control{
+    border: none;
+}
+
+.input-group-text{
+    border: none;
+}
+
+.btn-warning{
+    color: black;
+}

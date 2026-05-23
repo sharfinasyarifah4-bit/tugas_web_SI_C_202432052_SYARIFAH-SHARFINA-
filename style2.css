@@ -1,0 +1,73 @@
+/* Syarifahsharfina_202432052*/
+
+body{
+    margin: 0;
+    font-family: Verdana, sans-serif;
+    background-color: #f4f4f4;
+}
+
+/* Header */
+header{
+    background-color: #6ba7bf;
+    text-align: center;
+    padding: 25px 0;
+}
+
+header h1{
+    color: white;
+    margin-bottom: 20px;
+    font-size: 45px;
+}
+
+nav a{
+    text-decoration: none;
+    color: white;
+    border: 1px solid white;
+    padding: 8px 12px;
+    border-radius: 4px;
+    margin: 0 5px;
+    font-size: 14px;
+}
+
+nav a:hover{
+    background-color: white;
+    color: #6ba7bf;
+}
+
+nav a.active{
+    background-color: white;
+    color: #6ba7bf;
+    font-weight: bold;
+}
+
+/* Main */
+main{
+    padding: 30px;
+}
+
+main h2{
+    margin-bottom: 20px;
+}
+
+/* Table */
+.styled-table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+.styled-table th,
+.styled-table td{
+    border: 1px solid #d6d6d6;
+    padding: 20px;
+}
+
+.styled-table thead th{
+    background-color: #6ba7bf;
+    color: white;
+    text-align: center;
+}
+
+.styled-table tbody td{
+    background-color: #f7f7f7;
+}
